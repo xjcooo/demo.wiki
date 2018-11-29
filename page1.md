@@ -3,3 +3,7 @@ demo page1
 2. spring
 3. oracle
 4. mysql
+
+* intellij idea
+* Eclipse
+* NetBeans
