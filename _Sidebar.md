@@ -1,5 +1,5 @@
 ## HOME
-*[主页](http://www.baidu.com)
+[主页](http://www.baidu.com)
 
 ## PAGE
-*[分页1](http://localhost:8080)
+[分页1](http://localhost:8080)
